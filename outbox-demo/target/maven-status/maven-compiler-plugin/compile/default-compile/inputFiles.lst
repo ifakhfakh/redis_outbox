@@ -1,0 +1,8 @@
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/OrderConsumer.java
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/OrderController.java
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/OutboxDemoApplication.java
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/OutboxEvent.java
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/OutboxEventRepository.java
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/OutboxRelayWorker.java
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/OutboxStatus.java
+/workspaces/codespaces-blank/outbox-demo/src/main/java/com/example/outbox/RabbitConfig.java
